@@ -132,6 +132,6 @@ ocean-plastic-risk-assessment-dashboard/
 
 ## Author
 
-**Anu Sajeev**
+**Anu P S**
 
 Aspiring Data Analyst | Power BI | Excel | Data Visualization | Business Intelligence
